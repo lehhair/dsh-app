@@ -1,1 +1,1 @@
-{"name":"dsh-runtime","private":true,"dependencies":{"@deepseek-ai/dsh":"^0.2.2-rc.5"}}
+{"name":"dsh-runtime","private":true,"dependencies":{"@deepseek-ai/dsh":"^0.3.0-rc.1"}}
